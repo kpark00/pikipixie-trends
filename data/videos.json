@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-20 23:45",
+ "last_updated": "2026-12-22 02:17",
  "videos": {
   "yt_nthzXzSmjvM": {
    "id": "yt_nthzXzSmjvM",
@@ -74763,7 +74763,7 @@
    "published": "2026-11-21T05:31:04Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-22": 0,
     "2026-11-23": 0,
@@ -74792,7 +74792,8 @@
     "2026-12-17": 5,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 5
+    "2026-12-20": 5,
+    "2026-12-22": 5
    }
   },
   "yt_4KQn4jf0eAw": {
@@ -74861,7 +74862,7 @@
    "published": "2026-11-22T00:58:46Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-23": 21,
     "2026-11-24": 23,
@@ -74889,7 +74890,8 @@
     "2026-12-17": 29,
     "2026-12-18": 29,
     "2026-12-19": 29,
-    "2026-12-20": 30
+    "2026-12-20": 30,
+    "2026-12-22": 30
    }
   },
   "yt_RwoTRSW312c": {
@@ -74905,7 +74907,7 @@
    "published": "2026-11-22T02:58:49Z",
    "keyword": "헤어 미스트",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-23": 5,
     "2026-11-24": 6,
@@ -74933,7 +74935,8 @@
     "2026-12-17": 15,
     "2026-12-18": 15,
     "2026-12-19": 15,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-22": 15
    }
   },
   "yt_Rg7Ec3NARgk": {
@@ -74972,7 +74975,7 @@
    "published": "2026-11-24T03:52:17Z",
    "keyword": "헤어케어 루틴",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-24": 2,
     "2026-11-25": 0,
@@ -74999,7 +75002,8 @@
     "2026-12-17": 6,
     "2026-12-18": 6,
     "2026-12-19": 7,
-    "2026-12-20": 8
+    "2026-12-20": 8,
+    "2026-12-22": 8
    }
   },
   "yt_w3taU_7bRZE": {
@@ -75036,7 +75040,7 @@
    "published": "2026-11-23T15:52:19Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-24": 16,
     "2026-11-25": 31,
@@ -75063,7 +75067,8 @@
     "2026-12-17": 51,
     "2026-12-18": 51,
     "2026-12-19": 53,
-    "2026-12-20": 54
+    "2026-12-20": 54,
+    "2026-12-22": 54
    }
   },
   "yt_4Ror8weAPic": {
@@ -75079,7 +75084,7 @@
    "published": "2026-11-23T21:52:19Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-24": 2,
     "2026-11-25": 3,
@@ -75106,7 +75111,8 @@
     "2026-12-17": 6,
     "2026-12-18": 6,
     "2026-12-19": 6,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-22": 6
    }
   },
   "yt_XpB-xo-kRSs": {
@@ -75122,7 +75128,7 @@
    "published": "2026-11-23T19:52:20Z",
    "keyword": "헤어 미스트",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-24": 2,
     "2026-11-25": 2,
@@ -75149,7 +75155,8 @@
     "2026-12-17": 10,
     "2026-12-18": 10,
     "2026-12-19": 10,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-22": 10
    }
   },
   "yt_9Bpf-0Pro6M": {
@@ -75249,13 +75256,13 @@
    "channel": "쇼핑백과",
    "url": "https://www.youtube.com/shorts/IyfBM9taehA",
    "thumbnail": "https://i.ytimg.com/vi/IyfBM9taehA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBAhF9G7Ch9cYpGvBHjz4dmajOWMQ",
-   "views": 40,
+   "views": 43,
    "likes": 0,
    "duration": 100,
    "published": "2026-11-24T12:36:13Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-25": 2,
     "2026-11-26": 3,
@@ -75281,7 +75288,8 @@
     "2026-12-17": 36,
     "2026-12-18": 40,
     "2026-12-19": 40,
-    "2026-12-20": 40
+    "2026-12-20": 40,
+    "2026-12-22": 43
    }
   },
   "yt_zUH_Bnuf2E0": {
@@ -75582,13 +75590,13 @@
    "channel": "뉴메이슨",
    "url": "https://www.youtube.com/shorts/a9jKXOtLZ0Y",
    "thumbnail": "https://i.ytimg.com/vi/a9jKXOtLZ0Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCYKz-psDqTiGBgL5WEhP_JUMenBg",
-   "views": 52,
+   "views": 53,
    "likes": 0,
    "duration": 64,
    "published": "2026-11-27T02:49:42Z",
    "keyword": "헤어 에센스",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-28": 24,
     "2026-11-29": 28,
@@ -75611,7 +75619,8 @@
     "2026-12-17": 49,
     "2026-12-18": 50,
     "2026-12-19": 51,
-    "2026-12-20": 52
+    "2026-12-20": 52,
+    "2026-12-22": 53
    }
   },
   "yt_YFqgTBp4oIU": {
@@ -75654,13 +75663,13 @@
    "channel": " 비교왕",
    "url": "https://www.youtube.com/shorts/FtAUWtdTdGk",
    "thumbnail": "https://i.ytimg.com/vi/FtAUWtdTdGk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCWN_iFa-OmHRf_Ab8FKlL_VT4y2g",
-   "views": 276,
+   "views": 296,
    "likes": 0,
    "duration": 43,
    "published": "2026-11-26T02:49:44Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-28": 24,
     "2026-11-29": 33,
@@ -75683,7 +75692,8 @@
     "2026-12-17": 198,
     "2026-12-18": 226,
     "2026-12-19": 244,
-    "2026-12-20": 276
+    "2026-12-20": 276,
+    "2026-12-22": 296
    }
   },
   "yt_Cnp8Cnd8_S4": {
@@ -75699,7 +75709,7 @@
    "published": "2026-11-28T01:49:46Z",
    "keyword": "헤어케어 루틴",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-28": 3,
     "2026-11-29": 39,
@@ -75722,7 +75732,8 @@
     "2026-12-17": 134,
     "2026-12-18": 134,
     "2026-12-19": 135,
-    "2026-12-20": 135
+    "2026-12-20": 135,
+    "2026-12-22": 135
    }
   },
   "yt_ZFcKlfLyClc": {
@@ -75766,13 +75777,13 @@
    "channel": "스타일태그",
    "url": "https://www.youtube.com/shorts/qxyTeNEwhWQ",
    "thumbnail": "https://i.ytimg.com/vi/qxyTeNEwhWQ/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAARafSNlq3d9ZFE4nWTMDhsLHKbQ",
-   "views": 41,
+   "views": 53,
    "likes": 0,
    "duration": 91,
    "published": "2026-11-27T07:49:49Z",
    "keyword": "올리브영 헤어",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-28": 1,
     "2026-11-29": 3,
@@ -75795,7 +75806,8 @@
     "2026-12-17": 32,
     "2026-12-18": 34,
     "2026-12-19": 37,
-    "2026-12-20": 41
+    "2026-12-20": 41,
+    "2026-12-22": 53
    }
   },
   "yt_k-t9GE6lnmg": {
@@ -75934,7 +75946,7 @@
    "published": "2026-11-29T10:03:23Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-11-30": 2,
     "2026-12-01": 0,
@@ -75955,7 +75967,8 @@
     "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-22": 1
    }
   },
   "yt_B9D2Oq0DvpE": {
@@ -75965,13 +75978,13 @@
    "channel": "뚱땅똥땅",
    "url": "https://www.youtube.com/shorts/B9D2Oq0DvpE",
    "thumbnail": "https://i.ytimg.com/vi/B9D2Oq0DvpE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD1thphGR09Wy2D4rfHxU3giVrwxw",
-   "views": 117,
+   "views": 118,
    "likes": 0,
    "duration": 180,
    "published": "2026-11-30T09:26:12Z",
    "keyword": "헤어 트리트먼트",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-01": 59,
     "2026-12-02": 97,
@@ -75991,7 +76004,8 @@
     "2026-12-17": 117,
     "2026-12-18": 117,
     "2026-12-19": 117,
-    "2026-12-20": 117
+    "2026-12-20": 117,
+    "2026-12-22": 118
    }
   },
   "yt_7q39bWVjhms": {
@@ -76089,7 +76103,7 @@
    "published": "2026-11-30T09:26:17Z",
    "keyword": "헤어 미스트",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-01": 4,
     "2026-12-02": 4,
@@ -76109,7 +76123,8 @@
     "2026-12-17": 21,
     "2026-12-18": 21,
     "2026-12-19": 21,
-    "2026-12-20": 21
+    "2026-12-20": 21,
+    "2026-12-22": 21
    }
   },
   "yt_sZDRNgcfsGg": {
@@ -76147,7 +76162,7 @@
    "published": "2026-12-01T16:16:07Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-02": 9,
     "2026-12-03": 14,
@@ -76166,7 +76181,8 @@
     "2026-12-17": 20,
     "2026-12-18": 20,
     "2026-12-19": 20,
-    "2026-12-20": 20
+    "2026-12-20": 20,
+    "2026-12-22": 20
    }
   },
   "yt_Yiw-jBrz5Lg": {
@@ -76182,7 +76198,7 @@
    "published": "2026-12-01T16:16:09Z",
    "keyword": "헤어케어 루틴",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-02": 17,
     "2026-12-03": 29,
@@ -76201,7 +76217,8 @@
     "2026-12-17": 56,
     "2026-12-18": 56,
     "2026-12-19": 56,
-    "2026-12-20": 57
+    "2026-12-20": 57,
+    "2026-12-22": 57
    }
   },
   "yt_vpOwcJEYPQk": {
@@ -76251,7 +76268,7 @@
    "published": "2026-12-02T02:16:11Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-02": 0,
     "2026-12-03": 5,
@@ -76270,7 +76287,8 @@
     "2026-12-17": 16,
     "2026-12-18": 16,
     "2026-12-19": 16,
-    "2026-12-20": 16
+    "2026-12-20": 16,
+    "2026-12-22": 16
    }
   },
   "yt_sG91UMPxMd8": {
@@ -76280,13 +76298,13 @@
    "channel": "Ultra D Ai Studio",
    "url": "https://www.youtube.com/shorts/sG91UMPxMd8",
    "thumbnail": "https://i.ytimg.com/vi/sG91UMPxMd8/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IBMoFTAP&rs=AOn4CLAfzX1Q4FghqYE67-5DbzlL4ZnmLw&usqp=CBQ",
-   "views": 84,
+   "views": 97,
    "likes": 0,
    "duration": 16,
    "published": "2026-12-02T20:35:51Z",
    "keyword": "헤어 에센스",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-03": 24,
     "2026-12-05": 35,
@@ -76302,7 +76320,8 @@
     "2026-12-17": 79,
     "2026-12-18": 83,
     "2026-12-19": 84,
-    "2026-12-20": 84
+    "2026-12-20": 84,
+    "2026-12-22": 97
    }
   },
   "yt_6A_VzS58Sok": {
@@ -76360,13 +76379,13 @@
    "channel": "탈모인TV",
    "url": "https://www.youtube.com/shorts/W7B7xYbHP1U",
    "thumbnail": "https://i.ytimg.com/vi/W7B7xYbHP1U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3MRVip84M6YArao-kCR_mFBbyAw",
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "duration": 69,
    "published": "2026-12-02T20:35:54Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-03": 17,
     "2026-12-05": 22,
@@ -76384,7 +76403,8 @@
     "2026-12-17": 33,
     "2026-12-18": 34,
     "2026-12-19": 34,
-    "2026-12-20": 34
+    "2026-12-20": 34,
+    "2026-12-22": 35
    }
   },
   "yt_m6JpE2Oh1-s": {
@@ -76394,13 +76414,13 @@
    "channel": "워터씨의 사는 얘기",
    "url": "https://www.youtube.com/shorts/m6JpE2Oh1-s",
    "thumbnail": "https://i.ytimg.com/vi/m6JpE2Oh1-s/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDqQiPfCV1wnBCDPSHUx4RlfEY1og",
-   "views": 38,
+   "views": 39,
    "likes": 0,
    "duration": 151,
    "published": "2026-11-23T20:35:57Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-03": 21,
     "2026-12-05": 21,
@@ -76418,7 +76438,8 @@
     "2026-12-17": 37,
     "2026-12-18": 37,
     "2026-12-19": 37,
-    "2026-12-20": 38
+    "2026-12-20": 38,
+    "2026-12-22": 39
    }
   },
   "yt_LigZ9G3u7gk": {
@@ -76434,7 +76455,7 @@
    "published": "2026-12-03T00:35:59Z",
    "keyword": "올리브영 헤어",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-03": 2,
     "2026-12-05": 4,
@@ -76452,7 +76473,8 @@
     "2026-12-17": 15,
     "2026-12-18": 15,
     "2026-12-19": 15,
-    "2026-12-20": 17
+    "2026-12-20": 17,
+    "2026-12-22": 17
    }
   },
   "yt_1xSzq1WTqKQ": {
@@ -76462,13 +76484,13 @@
    "channel": "AI링링",
    "url": "https://www.youtube.com/shorts/1xSzq1WTqKQ",
    "thumbnail": "https://i.ytimg.com/vi/1xSzq1WTqKQ/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARh_IBMoKDAP&rs=AOn4CLC5TjOgNoZXsufdV8wisssDhLqsFA",
-   "views": 18,
+   "views": 21,
    "likes": 0,
    "duration": 31,
    "published": "2026-11-26T02:32:05Z",
    "keyword": "헤어 에센스",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-05": 12,
     "2026-12-06": 12,
@@ -76485,7 +76507,8 @@
     "2026-12-17": 15,
     "2026-12-18": 17,
     "2026-12-19": 17,
-    "2026-12-20": 18
+    "2026-12-20": 18,
+    "2026-12-22": 21
    }
   },
   "yt_F_LBq0TakKI": {
@@ -76501,7 +76524,7 @@
    "published": "2026-11-22T02:32:08Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-05": 21,
     "2026-12-06": 26,
@@ -76518,7 +76541,8 @@
     "2026-12-17": 53,
     "2026-12-18": 55,
     "2026-12-19": 58,
-    "2026-12-20": 58
+    "2026-12-20": 58,
+    "2026-12-22": 58
    }
   },
   "yt_SMDFPsj0kmA": {
@@ -76624,7 +76648,7 @@
    "published": "2026-11-22T02:32:10Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-05": 13,
     "2026-12-06": 13,
@@ -76641,7 +76665,8 @@
     "2026-12-17": 14,
     "2026-12-18": 14,
     "2026-12-19": 14,
-    "2026-12-20": 14
+    "2026-12-20": 14,
+    "2026-12-22": 14
    }
   },
   "yt_Us-dXfDfgQo": {
@@ -76735,7 +76760,7 @@
    "published": "2026-11-27T01:48:21Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-06": 14,
     "2026-12-07": 15,
@@ -76747,7 +76772,8 @@
     "2026-12-17": 18,
     "2026-12-18": 18,
     "2026-12-19": 18,
-    "2026-12-20": 18
+    "2026-12-20": 18,
+    "2026-12-22": 18
    }
   },
   "yt_usSee2YAQsU": {
@@ -76763,7 +76789,7 @@
    "published": "2026-12-05T01:48:21Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-06": 7,
     "2026-12-10": 10,
@@ -76776,7 +76802,8 @@
     "2026-12-17": 14,
     "2026-12-18": 14,
     "2026-12-19": 14,
-    "2026-12-20": 14
+    "2026-12-20": 14,
+    "2026-12-22": 14
    }
   },
   "yt_ebjwndN8isI": {
@@ -76846,7 +76873,7 @@
    "published": "2026-11-26T01:48:24Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-06": 5,
     "2026-12-12": 6,
@@ -76857,7 +76884,8 @@
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 8,
-    "2026-12-20": 9
+    "2026-12-20": 9,
+    "2026-12-22": 9
    }
   },
   "yt_2LQCPnhjkeY": {
@@ -76873,7 +76901,7 @@
    "published": "2026-12-05T01:48:25Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-06": 3,
     "2026-12-07": 3,
@@ -76889,7 +76917,8 @@
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-22": 3
    }
   },
   "yt_mEtKU_Eilz0": {
@@ -76899,13 +76928,13 @@
    "channel": "Ultra D Ai Studio",
    "url": "https://www.youtube.com/shorts/mEtKU_Eilz0",
    "thumbnail": "https://i.ytimg.com/vi/mEtKU_Eilz0/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhbIF8oZTAP&rs=AOn4CLDiVc6Orq0vBlOiXZ2cDimDE0qXIg&usqp=CBQ",
-   "views": 88,
+   "views": 95,
    "likes": 0,
    "duration": 31,
    "published": "2026-12-03T01:57:01Z",
    "keyword": "헤어 에센스",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-07": 12,
     "2026-12-08": 16,
@@ -76920,7 +76949,8 @@
     "2026-12-17": 78,
     "2026-12-18": 81,
     "2026-12-19": 84,
-    "2026-12-20": 88
+    "2026-12-20": 88,
+    "2026-12-22": 95
    }
   },
   "yt_TGObRELWfN4": {
@@ -76930,13 +76960,13 @@
    "channel": "돌직꾸쇼핑",
    "url": "https://www.youtube.com/shorts/TGObRELWfN4",
    "thumbnail": "https://i.ytimg.com/vi/TGObRELWfN4/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCGNPnlV07DguQelCf4ualwLAtD8g",
-   "views": 59,
+   "views": 62,
    "likes": 0,
    "duration": 54,
    "published": "2026-11-30T01:57:04Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-07": 17,
     "2026-12-08": 22,
@@ -76951,7 +76981,8 @@
     "2026-12-17": 46,
     "2026-12-18": 50,
     "2026-12-19": 52,
-    "2026-12-20": 59
+    "2026-12-20": 59,
+    "2026-12-22": 62
    }
   },
   "yt_FeiBStFD45g": {
@@ -76961,13 +76992,13 @@
    "channel": "earning-review&trend",
    "url": "https://www.youtube.com/shorts/FeiBStFD45g",
    "thumbnail": "https://i.ytimg.com/vi/FeiBStFD45g/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDVUqFsSyiqzAmme3LM28p484pnig",
-   "views": 113,
+   "views": 114,
    "likes": 0,
    "duration": 118,
    "published": "2026-12-05T01:57:04Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-07": 45,
     "2026-12-08": 59,
@@ -76982,7 +77013,8 @@
     "2026-12-17": 102,
     "2026-12-18": 108,
     "2026-12-19": 111,
-    "2026-12-20": 113
+    "2026-12-20": 113,
+    "2026-12-22": 114
    }
   },
   "yt_08eUXWsZPJs": {
@@ -77074,7 +77106,7 @@
    "published": "2026-12-03T06:47:29Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-08": 9,
     "2026-12-09": 9,
@@ -77087,7 +77119,8 @@
     "2026-12-17": 11,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 12
+    "2026-12-20": 12,
+    "2026-12-22": 12
    }
   },
   "yt_c1a5WeA5-aQ": {
@@ -77151,13 +77184,13 @@
    "channel": "바라움",
    "url": "https://www.youtube.com/shorts/eQcM71UjoXs",
    "thumbnail": "https://i.ytimg.com/vi/eQcM71UjoXs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD0wABWJDAPmGJ0WjRvvfaRA6mhKA",
-   "views": 36,
+   "views": 40,
    "likes": 0,
    "duration": 40,
    "published": "2026-12-10T02:54:57Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-10": 1,
     "2026-12-11": 3,
@@ -77169,7 +77202,8 @@
     "2026-12-17": 29,
     "2026-12-18": 31,
     "2026-12-19": 33,
-    "2026-12-20": 36
+    "2026-12-20": 36,
+    "2026-12-22": 40
    }
   },
   "yt_Qbq8adYImF8": {
@@ -77185,7 +77219,7 @@
    "published": "2026-12-03T10:26:52Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-11": 78,
     "2026-12-12": 79,
@@ -77196,7 +77230,8 @@
     "2026-12-17": 84,
     "2026-12-18": 84,
     "2026-12-19": 84,
-    "2026-12-20": 84
+    "2026-12-20": 84,
+    "2026-12-22": 84
    }
   },
   "yt_0tNjjDUvYOo": {
@@ -77233,7 +77268,7 @@
    "published": "2026-11-27T10:26:52Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-11": 21,
     "2026-12-12": 22,
@@ -77244,7 +77279,8 @@
     "2026-12-17": 23,
     "2026-12-18": 23,
     "2026-12-19": 24,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-22": 24
    }
   },
   "yt_pNCq7OvmQ_o": {
@@ -77304,7 +77340,7 @@
    "published": "2026-12-10T10:26:55Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-11": 15,
     "2026-12-12": 16,
@@ -77315,7 +77351,8 @@
     "2026-12-17": 21,
     "2026-12-18": 21,
     "2026-12-19": 21,
-    "2026-12-20": 22
+    "2026-12-20": 22,
+    "2026-12-22": 22
    }
   },
   "yt_WgnOhut8x1M": {
@@ -77325,13 +77362,13 @@
    "channel": "Kashees Fitness",
    "url": "https://www.youtube.com/shorts/WgnOhut8x1M",
    "thumbnail": "https://i.ytimg.com/vi/WgnOhut8x1M/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLAJBsZHrzJGapL0iK_aOdU-f6nDMA",
-   "views": 9471,
+   "views": 9648,
    "likes": 0,
    "duration": 105,
    "published": "2026-12-12T04:38:42Z",
    "keyword": "헤어 오일",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-12": 841,
     "2026-12-13": 4516,
@@ -77340,7 +77377,8 @@
     "2026-12-17": 8532,
     "2026-12-18": 9006,
     "2026-12-19": 9261,
-    "2026-12-20": 9471
+    "2026-12-20": 9471,
+    "2026-12-22": 9648
    }
   },
   "yt_bWP7btchCHI": {
@@ -77376,13 +77414,13 @@
    "channel": "바라움",
    "url": "https://www.youtube.com/shorts/eG7Za8YcRos",
    "thumbnail": "https://i.ytimg.com/vi/eG7Za8YcRos/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCrDUrRiC6WATxU3Y6CtbfNW0sTUA",
-   "views": 70,
+   "views": 83,
    "likes": 0,
    "duration": 50,
    "published": "2026-12-07T10:38:43Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-12": 13,
     "2026-12-13": 14,
@@ -77392,7 +77430,8 @@
     "2026-12-17": 50,
     "2026-12-18": 51,
     "2026-12-19": 59,
-    "2026-12-20": 70
+    "2026-12-20": 70,
+    "2026-12-22": 83
    }
   },
   "yt_0-2K65KtDgU": {
@@ -77408,7 +77447,7 @@
    "published": "2026-12-12T05:38:45Z",
    "keyword": "헤어케어 루틴",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-12": 0,
     "2026-12-13": 6,
@@ -77418,7 +77457,8 @@
     "2026-12-17": 27,
     "2026-12-18": 27,
     "2026-12-19": 28,
-    "2026-12-20": 28
+    "2026-12-20": 28,
+    "2026-12-22": 28
    }
   },
   "yt_hyFBGScWZvQ": {
@@ -77460,7 +77500,7 @@
    "published": "2026-11-29T10:38:46Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-12": 4,
     "2026-12-13": 4,
@@ -77470,7 +77510,8 @@
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 4,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-22": 4
    }
   },
   "yt_KxfqzvjxnGE": {
@@ -77558,7 +77599,7 @@
    "published": "2026-12-05T08:46:16Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-13": 14,
     "2026-12-14": 17,
@@ -77567,7 +77608,8 @@
     "2026-12-17": 20,
     "2026-12-18": 26,
     "2026-12-19": 26,
-    "2026-12-20": 26
+    "2026-12-20": 26,
+    "2026-12-22": 26
    }
   },
   "yt_onLUhbQYafA": {
@@ -77583,7 +77625,7 @@
    "published": "2026-11-29T08:46:16Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-13": 13,
     "2026-12-14": 13,
@@ -77592,7 +77634,8 @@
     "2026-12-17": 13,
     "2026-12-18": 14,
     "2026-12-19": 14,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-22": 15
    }
   },
   "yt_o5flx6B83vw": {
@@ -77649,14 +77692,15 @@
    "published": "2026-12-14T14:59:53Z",
    "keyword": "헤어 트리트먼트",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-15": 14,
     "2026-12-16": 21,
     "2026-12-17": 42,
     "2026-12-18": 42,
     "2026-12-19": 42,
-    "2026-12-20": 42
+    "2026-12-20": 42,
+    "2026-12-22": 42
    }
   },
   "yt_40OgGlDQd1w": {
@@ -77666,20 +77710,21 @@
    "channel": "Mina.이나.h",
    "url": "https://www.youtube.com/shorts/40OgGlDQd1w",
    "thumbnail": "https://i.ytimg.com/vi/40OgGlDQd1w/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxXuK1j8ohFpTmhzaSAoPgjpMF-g",
-   "views": 1214,
+   "views": 1218,
    "likes": 0,
    "duration": 169,
    "published": "2026-12-14T14:59:54Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-15": 367,
     "2026-12-16": 373,
     "2026-12-17": 1182,
     "2026-12-18": 1195,
     "2026-12-19": 1203,
-    "2026-12-20": 1214
+    "2026-12-20": 1214,
+    "2026-12-22": 1218
    }
   },
   "yt_GZSJRcgsipo": {
@@ -77713,13 +77758,14 @@
    "published": "2026-12-02T09:15:03Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-16": 12,
     "2026-12-17": 15,
     "2026-12-18": 16,
     "2026-12-19": 17,
-    "2026-12-20": 17
+    "2026-12-20": 17,
+    "2026-12-22": 17
    }
   },
   "yt_wY96Fs9UBt0": {
@@ -77729,19 +77775,20 @@
    "channel": "맛있어요",
    "url": "https://www.youtube.com/shorts/wY96Fs9UBt0",
    "thumbnail": "https://i.ytimg.com/vi/wY96Fs9UBt0/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xii85f_Aw4I1ejh2AYY4OoEIOCoAQ==&rs=AOn4CLBJOlzxbyl6ikXFggDBXAn39Zm_HQ",
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "duration": 63,
    "published": "2026-12-09T09:15:03Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-16": 5,
     "2026-12-17": 5,
     "2026-12-18": 5,
     "2026-12-19": 6,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-22": 7
    }
   },
   "yt_0fBuN5WvCuk": {
@@ -77757,13 +77804,14 @@
    "published": "2026-12-09T09:15:03Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-16": 8,
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 8,
-    "2026-12-20": 8
+    "2026-12-20": 8,
+    "2026-12-22": 8
    }
   },
   "yt_5uQcm65Xw0g": {
@@ -77834,18 +77882,19 @@
    "channel": "할인발견단",
    "url": "https://www.youtube.com/shorts/U_zlodHYvTs",
    "thumbnail": "https://i.ytimg.com/vi/U_zlodHYvTs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAa9bSCD0qTbu1d7qMqXllYA2C2MA",
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "duration": 116,
    "published": "2026-12-11T01:28:50Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-17": 6,
     "2026-12-18": 9,
     "2026-12-19": 10,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-22": 11
    }
   },
   "yt_6JgTEZu_j5c": {
@@ -77873,18 +77922,19 @@
    "channel": "전자매TV",
    "url": "https://www.youtube.com/shorts/9kW1Er4U9OM",
    "thumbnail": "https://i.ytimg.com/vi/9kW1Er4U9OM/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIEwoPzAP&rs=AOn4CLAzMLw0IR2zFTlLv6LiN491VOXLVg",
-   "views": 47,
+   "views": 49,
    "likes": 0,
    "duration": 129,
    "published": "2026-12-16T15:28:50Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-17": 13,
     "2026-12-18": 22,
     "2026-12-19": 43,
-    "2026-12-20": 47
+    "2026-12-20": 47,
+    "2026-12-22": 49
    }
   },
   "yt_6NLmNYy6FU4": {
@@ -77894,18 +77944,19 @@
    "channel": "바라움",
    "url": "https://www.youtube.com/shorts/6NLmNYy6FU4",
    "thumbnail": "https://i.ytimg.com/vi/6NLmNYy6FU4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDfwlLc6ZiM75BrCS-5UPIqg-ttCQ",
-   "views": 10,
+   "views": 12,
    "likes": 0,
    "duration": 42,
    "published": "2026-12-17T01:23:50Z",
    "keyword": "머릿결 관리",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-17": 5,
     "2026-12-18": 9,
     "2026-12-19": 9,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-22": 12
    }
   },
   "yt_mgz65YC4NNo": {
@@ -77921,12 +77972,13 @@
    "published": "2026-12-11T23:42:27Z",
    "keyword": "헤어 트리트먼트",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-17": 10,
     "2026-12-18": 11,
     "2026-12-19": 11,
-    "2026-12-20": 12
+    "2026-12-20": 12,
+    "2026-12-22": 12
    }
   },
   "yt_fIdGjVamSVU": {
@@ -77954,18 +78006,19 @@
    "channel": "오르제나ORJENA",
    "url": "https://www.youtube.com/shorts/PRwIvHzlmhI",
    "thumbnail": "https://i.ytimg.com/vi/PRwIvHzlmhI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDTs3Rxvz4IwueCIviNSaK2DRn59w",
-   "views": 15,
+   "views": 22,
    "likes": 0,
    "duration": 38,
    "published": "2026-12-17T02:42:30Z",
    "keyword": "헤어케어 루틴",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-17": 8,
     "2026-12-18": 16,
     "2026-12-19": 15,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-22": 22
    }
   },
   "yt_cGFwoWbGjLY": {
@@ -77981,11 +78034,12 @@
    "published": "2026-12-04T23:45:53Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-18": 13,
     "2026-12-19": 13,
-    "2026-12-20": 13
+    "2026-12-20": 13,
+    "2026-12-22": 13
    }
   },
   "yt_1TdIpFtYKDk": {
@@ -77995,17 +78049,18 @@
    "channel": "바라움",
    "url": "https://www.youtube.com/shorts/1TdIpFtYKDk",
    "thumbnail": "https://i.ytimg.com/vi/1TdIpFtYKDk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBPSfMReSzUMyyrNwZFcQaPUVB7Wg",
-   "views": 24,
+   "views": 27,
    "likes": 0,
    "duration": 35,
    "published": "2026-12-14T23:45:53Z",
    "keyword": "샴푸 추천",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-18": 13,
     "2026-12-19": 16,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-22": 27
    }
   },
   "yt_cvYSjzz0FtU": {
@@ -78015,17 +78070,18 @@
    "channel": "리뷰킹",
    "url": "https://www.youtube.com/shorts/cvYSjzz0FtU",
    "thumbnail": "https://i.ytimg.com/vi/cvYSjzz0FtU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAWMKElJTw2dKBIT9fSjOM96PuXHg",
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "duration": 133,
    "published": "2026-12-14T23:45:56Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-18": 6,
     "2026-12-19": 7,
-    "2026-12-20": 7
+    "2026-12-20": 7,
+    "2026-12-22": 9
    }
   },
   "yt_I4q5Vh-766A": {
@@ -78041,11 +78097,12 @@
    "published": "2026-12-13T23:45:58Z",
    "keyword": "올리브영 헤어",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-22": 2
    }
   },
   "yt_XUPk_3oaDfU": {
@@ -78055,16 +78112,17 @@
    "channel": "리뷰월드컵",
    "url": "https://www.youtube.com/shorts/XUPk_3oaDfU",
    "thumbnail": "https://i.ytimg.com/vi/XUPk_3oaDfU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBm62CGG-nDP3dYCEerZuejl-B4Mw",
-   "views": 15,
+   "views": 18,
    "likes": 0,
    "duration": 151,
    "published": "2026-12-13T23:13:43Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-19": 12,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-22": 18
    }
   },
   "yt_SNCbtVAs40Q": {
@@ -78074,16 +78132,17 @@
    "channel": "일상단골",
    "url": "https://www.youtube.com/shorts/SNCbtVAs40Q",
    "thumbnail": "https://i.ytimg.com/vi/SNCbtVAs40Q/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDquY2q9SNakdjx20EwancrGYct7A",
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "duration": 85,
    "published": "2026-12-19T02:13:45Z",
    "keyword": "헤어 미스트",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-22": 4
    }
   },
   "yt__O5_F5wnlTA": {
@@ -78099,9 +78158,10 @@
    "published": "2026-12-06T23:43:44Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
-    "2026-12-20": 8
+    "2026-12-20": 8,
+    "2026-12-22": 8
    }
   },
   "yt_Xr4Qs0YbhTk": {
@@ -78117,9 +78177,10 @@
    "published": "2026-11-29T23:43:44Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
-    "2026-12-20": 7
+    "2026-12-20": 7,
+    "2026-12-22": 7
    }
   },
   "yt_4U8cI_r_xos": {
@@ -78135,9 +78196,10 @@
    "published": "2026-12-07T23:43:44Z",
    "keyword": "셀프 염색",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-22": 15
    }
   },
   "yt_vVH1h3saHow": {
@@ -78153,9 +78215,64 @@
    "published": "2026-12-20T22:43:46Z",
    "keyword": "올리브영 헤어",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "history": {
-    "2026-12-20": 0
+    "2026-12-20": 0,
+    "2026-12-22": 0
+   }
+  },
+  "yt_x13MnhwxQYc": {
+   "id": "yt_x13MnhwxQYc",
+   "platform": "youtube",
+   "title": "두피부터 머릿결까지, 홈케어의 혁신 🌿 닥터포헤어 광고",
+   "channel": "5F6",
+   "url": "https://www.youtube.com/shorts/x13MnhwxQYc",
+   "thumbnail": "https://i.ytimg.com/vi/x13MnhwxQYc/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCzu0Ll4_b2e2JMUbdTVmEMLXelog",
+   "views": 19,
+   "likes": 0,
+   "duration": 60,
+   "published": "2026-12-21T04:15:05Z",
+   "keyword": "샴푸 추천",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "history": {
+    "2026-12-22": 19
+   }
+  },
+  "yt_c_IiNoE74RQ": {
+   "id": "yt_c_IiNoE74RQ",
+   "platform": "youtube",
+   "title": "[소액결제현금화] 미용실 염색 vs 셀프 염색, 1년 비용 계산",
+   "channel": "wh2em",
+   "url": "https://www.youtube.com/shorts/c_IiNoE74RQ",
+   "thumbnail": "https://i.ytimg.com/vi/c_IiNoE74RQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDe1pxbLDYahXv5-1vIQPTNGKnY5g",
+   "views": 1484,
+   "likes": 0,
+   "duration": 122,
+   "published": "2026-12-21T12:15:08Z",
+   "keyword": "셀프 염색",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "history": {
+    "2026-12-22": 1484
+   }
+  },
+  "yt_FTFE2L_2Aqs": {
+   "id": "yt_FTFE2L_2Aqs",
+   "platform": "youtube",
+   "title": "새앙머리 새치염색약: 10분 만에 완성하는 자연스러운 컬러와 두피 보호!",
+   "channel": "살림픽업",
+   "url": "https://www.youtube.com/shorts/FTFE2L_2Aqs",
+   "thumbnail": "https://i.ytimg.com/vi/FTFE2L_2Aqs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCTX32PPPKnU3M-GgayrxOfhuVZng",
+   "views": 5,
+   "likes": 0,
+   "duration": 74,
+   "published": "2026-12-08T02:15:08Z",
+   "keyword": "셀프 염색",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "history": {
+    "2026-12-22": 5
    }
   }
  },
